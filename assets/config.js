@@ -1,0 +1,1 @@
+window.SITE_CONFIG={supabaseUrl:"",supabaseKey:"",adminEmail:"jcmesias@up.edu.ph"};

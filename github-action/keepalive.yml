@@ -1,0 +1,22 @@
+# Keeps the free Supabase project awake by reading the site once every 3 days.
+# Put this file in your GitHub repo at:  .github/workflows/keepalive.yml
+# It needs two repository secrets: SUPABASE_URL and SUPABASE_ANON_KEY.
+name: Keep Supabase awake
+
+on:
+  schedule:
+    - cron: "23 2 */3 * *"   # every 3 days, ~10:23 AM Manila time
+  workflow_dispatch:          # lets you run it by hand from the Actions tab
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          curl -fsS "$SUPABASE_URL/rest/v1/site_profile?select=id" \
+            -H "apikey: $SUPABASE_KEY" -H "Authorization: Bearer $SUPABASE_KEY" -o /dev/null
+          echo "Supabase is awake"
