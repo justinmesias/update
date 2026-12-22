@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Class schedule — John Justin C. Mesias</title>
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/latin-700.css">
+<link rel="stylesheet" href="assets/cv.css?v=1.8">
+<link rel="stylesheet" href="assets/sched.css?v=1.8">
+</head>
+<body class="sched-page" id="sched-page">
+<div class="toolbar">
+  <a href="./" class="tb-link">← Website</a>
+  <div class="seg" role="group" aria-label="Paper">
+    <button type="button" data-v="letter">Letter</button>
+    <button type="button" data-v="a4">A4</button>
+    <button type="button" data-v="long">Long (8.5 × 13)</button>
+  </div>
+  <button type="button" class="tb-print" id="print">Print / Save as PDF</button>
+</div>
+<main><div id="sheet" class="sheet-l letter"><div class="sg-empty">Loading…</div></div></main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/config.js?v=1.8"></script>
+<script src="data/seed.js?v=1.8"></script>
+<script src="assets/core.js?v=1.8"></script>
+<script src="assets/sched.js?v=1.8"></script>
+</body>
+</html>
