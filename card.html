@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Calling card — print</title>
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/latin-700.css">
+<link rel="stylesheet" href="assets/cv.css?v=1.7">
+<link rel="stylesheet" href="assets/card.css?v=1.7">
+</head>
+<body class="card-page" id="card-print-page">
+<div class="toolbar">
+  <a href="admin.html" class="tb-link">← OpisMate</a>
+  <div class="seg" role="group" aria-label="Layout">
+    <button type="button" data-k="layout" data-v="sheet">Print at home (10 per page)</button>
+    <button type="button" data-k="layout" data-v="shop">For a print shop</button>
+  </div>
+  <div class="seg" role="group" aria-label="Paper" id="paper-seg">
+    <button type="button" data-k="paper" data-v="letter">Letter</button>
+    <button type="button" data-k="paper" data-v="a4">A4</button>
+  </div>
+  <label class="cp-cuts" id="cuts-wrap"><input type="checkbox" id="cuts"> Cutting guides</label>
+  <button type="button" class="tb-print" id="print">Print / Save as PDF</button>
+</div>
+<p class="cp-hint" id="hint"></p>
+<main id="pages"><p style="color:#98a1b1">Loading…</p></main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/config.js?v=1.7"></script>
+<script src="data/seed.js?v=1.7"></script>
+<script src="assets/core.js?v=1.7"></script>
+<script src="assets/card.js?v=1.7"></script>
+</body>
+</html>
