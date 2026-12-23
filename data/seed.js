@@ -29,7 +29,7 @@ window.SITE_SEED = {
   "email": "jcmesias@up.edu.ph",
   "phone": "",
   "photo_url": "",
-  "website": "https://justinmesias.github.io/update/",
+  "website": "https://cv.justinmesias.com/",
   "links": {
    "orcid": "https://orcid.org/0009-0005-5486-7309",
    "scholar": "https://scholar.google.com/citations?user=3Q0F274AAAAJ",
@@ -923,6 +923,22 @@ window.SITE_SEED = {
    "show_site": false,
    "show_cv": true,
    "featured": false
+  },
+  {
+   "id": "coac-01",
+   "section": "coaching",
+   "title": "Bronze (3rd place), Philippine Statistics Quiz — NCR Regional Championship",
+   "people": "",
+   "org": "Philippine Statistics Quiz (PSQ) 2026",
+   "location": "",
+   "when_text": "14 Oct 2026",
+   "sort_date": "2026-10-14",
+   "details": "Coach of the UP Manila contestant.",
+   "url": "",
+   "status": "",
+   "show_site": true,
+   "show_cv": true,
+   "featured": true
   },
   {
    "id": "serv-01",
