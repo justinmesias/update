@@ -29,7 +29,7 @@ window.SITE_SEED = {
   "email": "jcmesias@up.edu.ph",
   "phone": "",
   "photo_url": "",
-  "website": "https://cv.justinmesias.com/",
+  "website": "https://opismate.justinmesias.com/",
   "links": {
    "orcid": "https://orcid.org/0009-0005-5486-7309",
    "scholar": "https://scholar.google.com/citations?user=3Q0F274AAAAJ",
